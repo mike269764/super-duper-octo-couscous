@@ -1,0 +1,179 @@
+ID_LastName
+Name: [Your Name]
+Course Code: INF213
+Title: FashionHub E-Commerce Prototype
+Exam Title: E-Business Architectures and Concepts Final Project
+
+Task 2: Mentor Organisation and Strategic Analysis
+
+Mentor Organisation: Zara
+Industry Sector: Fashion and Apparel Retail
+
+Introduction
+Zara is the selected mentor organisation for the FashionHub prototype website. Zara began as a traditional physical fashion retailer and later developed a strong online presence. The brand is now part of the Inditex group and is widely regarded as a leading example of how a fashion retailer can transform its e-commerce capabilities to support rapid customer growth and supply chain responsiveness.
+
+This report uses Zara as the mentor organisation because it demonstrates how an established fashion business can expand successfully into online retail. The analysis uses Zara’s experience to show the strategic opportunities and challenges that arise when a retailer moves from physical stores into digital channels.
+
+FashionHub is modelled on the same principles of responsive design, accessible user interfaces, and strong e-commerce features. The prototype website aims to meet course requirements by delivering an intuitive online shopping experience that works on both desktop and mobile devices.
+
+SWOT Analysis
+
+Strengths
+- Fast fashion business model with quick turnaround between design and store availability.
+- Global brand recognition and a large physical store network that supports omnichannel retail.
+- Strong supply chain integration that enables Zara to refresh collections rapidly.
+- Well-designed digital customer experience with mobile-friendly website and app.
+
+Weaknesses
+- Dependence on fast fashion model raises sustainability concerns.
+- Potential inventory complexity due to large variety of styles and sizes.
+- High marketing expectations due to strong brand perception.
+- May face difficulties in some markets because of cultural differences in fashion preferences.
+
+Opportunities
+- Growth in online shopping and mobile commerce offers new digital revenue streams.
+- Adoption of advanced analytics and personalization to improve customer engagement.
+- Expansion into emerging markets with localized e-commerce offerings.
+- Use of social media channels to create stronger online communities and direct-to-consumer campaigns.
+
+Threats
+- Intense competition from other online fashion retailers and marketplaces.
+- Economic changes that reduce consumer spending on apparel.
+- Supply chain disruptions from global events, logistics delays, or material shortages.
+- Regulatory pressure on packaging, sustainability, and labour standards.
+
+PESTLE Analysis
+
+Political
+- International trade policies, tariffs, and customs regulations affect Zara's supply chain and import/export activities.
+- Political stability in major markets influences retail operations and supply routes.
+- Local regulations on labour, taxation, and e-commerce require Zara to adapt to different rules across regions.
+
+Economic
+- Currency fluctuations affect pricing and margins in global retail markets.
+- Consumer spending patterns and economic conditions influence fashion purchases.
+- Inflation and rising raw materials costs can increase production and distribution expenses.
+
+Social
+- Changing consumer preferences toward sustainable, ethical fashion influence Zara's sourcing and product development.
+- Increasing use of social media and mobile devices shifts shopping behaviour toward digital channels.
+- Demographic trends and youth fashion culture shape demand for fast-changing apparel styles.
+
+Technological
+- Mobile commerce and responsive web design are essential for Zara's e-commerce channels.
+- Data analytics, inventory management systems, and digital payment technologies improve operations.
+- Automation, RFID tagging, and supply chain software support faster fulfilment.
+
+Legal
+- Compliance with data protection laws such as GDPR affects how Zara handles customer information.
+- E-commerce regulations around consumer rights, returns, and online sales must be followed.
+- Product safety, labelling, and advertising laws impact the organisation's marketing and merchandise.
+
+Environmental
+- Sustainable sourcing and waste reduction are increasingly important to Zara and its customers.
+- Environmental regulations influence packaging, carbon emissions, and resource usage.
+- Pressure for circular fashion practices encourages Zara to improve recycling and product lifecycle management.
+
+E-commerce Opportunities and Challenges
+
+Based on the SWOT and PESTLE analysis, Zara has capitalised on several e-commerce opportunities. Key opportunities include:
+- Expanding mobile commerce and digital sales as consumers increasingly shop using smartphones.
+- Creating personalised online retail experiences that encourage repeat purchases.
+- Growing global market reach through fast, localised e-commerce sites and cross-border shipping.
+
+Challenges Zara has encountered include:
+- Ensuring consistent customer experience across online, in-store, and mobile channels.
+- Managing rapid inventory replenishment while maintaining product availability.
+- Maintaining trust and security for online payments and customer data.
+
+Evaluation of Zara's Response to Challenges
+
+Zara has addressed these challenges by investing in technology, supply chain integration, and omni-channel services. The organisation has introduced e-commerce features like in-store pick-up, returns across channels, and fast global delivery. Zara's online platform is designed to work well on multiple devices, including desktop and mobile, which helps reduce friction for shoppers.
+
+Task 3: Supply Chain Challenges from Growth
+
+Impact of Growth on Supply Chain
+
+As Zara expanded its customer base and e-commerce sales, its supply chain faced several pressures. More online orders meant increased demand for accurate inventory tracking, fast order fulfilment, and reliable shipment. Larger sales volumes also required coordination between online warehouses, physical stores, and transportation networks.
+
+Supply Chain Challenges
+- Managing inventory across many product lines and sizes while avoiding stockouts.
+- Ensuring quick responsiveness to fashion trends and customer demand.
+- Maintaining delivery performance as order volumes increased.
+- Coordinating returns and exchanges in a way that supports good customer service.
+
+Responses to Supply Chain Challenges
+
+Zara has used a fast and flexible supply chain model to meet customer demand. Key responses include:
+- Centralised production planning with frequent small-batch shipments to stores and fulfilment centres.
+- Use of technology such as RFID tags and integrated inventory systems to track stock in real time.
+- Combining online and in-store inventory availability to fulfil orders from the closest location.
+- Offering flexible delivery options and quicker shipping times in major markets.
+
+Service and Fulfillment Improvements
+
+To provide high levels of service, Zara focuses on customer experience throughout the purchase process. This includes:
+- Clear order tracking updates and communication for customers.
+- Efficient returns handling and customer support for online purchases.
+- Ensuring that the website and mobile experience remain responsive during peak shopping periods.
+
+Task 4: Social Media Channels
+
+Selected Social Media Channels
+
+1. Instagram
+2. Twitter (now X)
+
+Reason for Selecting Instagram
+
+Instagram is a visual platform that suits fashion content well. Zara uses Instagram to share product images, outfit inspiration, styling tips, and short video content. This channel helps build a strong online community by engaging users through stories, posts, and branded hashtags.
+
+Benefits of Instagram
+- Enhances visual communication of new collections and promotions.
+- Drives interaction through comments, likes, and direct messages.
+- Supports influencer partnerships and user-generated content.
+- Increases brand visibility for mobile-first shoppers.
+
+Reason for Selecting Twitter (X)
+
+Twitter is effective for quick updates, customer service, and trend monitoring. Zara can use it to announce sales, answer customer enquiries, and share news about product launches or store events.
+
+Benefits of Twitter
+- Provides immediate communication with customers.
+- Allows fast responses to questions and issues.
+- Enables Zara to join conversations about fashion trends and sustainability.
+- Helps the brand maintain an active presence and build trust through transparency.
+
+Task 5: SSL and Payment Security
+
+SSL Certificate
+
+Secure Sockets Layer (SSL) is a security technology that encrypts the connection between a customer’s browser and the website server. Zara's e-commerce site should use HTTPS with a valid SSL certificate to protect data during transmission.
+
+Key Characteristics of SSL
+- Encrypts customer data such as login credentials, addresses, and payment details.
+- Verifies the website's identity through certificate authorities.
+- Displays a padlock icon in the browser address bar, giving customers visual assurance.
+- Prevents interception of sensitive data by third parties.
+
+PCI DSS Compliance
+
+Payment Card Industry Data Security Standard (PCI DSS) describes security standards for handling credit card information. A compliant e-commerce site ensures that payment data is stored, processed, and transmitted securely.
+
+Key Characteristics of PCI DSS
+- Uses secure payment processing methods and strong access controls.
+- Requires regular security testing and vulnerability scans.
+- Ensures protection of cardholder data at rest and in transit.
+- Includes monitoring, logging, and secure management of payment processes.
+
+Customer Confidence
+
+SSL and PCI DSS compliance both contribute to customer confidence in online shopping. When customers see HTTPS and know that payment systems follow industry standards, they are more likely to trust the website and complete transactions. These security measures reduce the risk of fraud and help protect personal and financial information.
+
+Conclusion
+
+The FashionHub prototype website demonstrates the required e-commerce architecture and design features for an assignment in e-business concepts. It includes six interlinked pages, responsive navigation, accessible features, multimedia content, social media feed elements, and an on-page search mechanism. By using Zara as the mentor organisation, the report presents SWOT and PESTLE analysis, supply chain evaluation, social media channel selection, and security considerations.
+
+The website and report together form a comprehensive submission for the final project. The design is intended to work well on desktop and mobile browsers and is structured to meet the criteria of the assignment.
+
+For the website prototype, the pages are designed for at least two common browsers such as Microsoft Edge and Google Chrome, and for multiple screen sizes including desktop monitors and mobile phones. The responsive navigation, accessible features, and multimedia elements are intended to provide a complete user experience similar to Zara’s modern e-commerce environment.

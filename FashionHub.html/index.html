@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSCARFRESH | Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="page-header">
+    <div class="brand">
+      <a href="index.html"><span class="logo">OSCARFRESH - PHONES AND ACCESSORIES</span></a>
+      <p class="tagline">Modern phones and accessories at affordable prices</p>
+    </div>
+    <button class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
+    <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li class="auth-links">
+          <a href="login.html" class="login-link">Login</a>
+          <a href="signup.html" class="signup-link">Sign Up</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+        <source src="WhatsApp Video 2026-05-17 at 02.55.19.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay">
+        <h1>Discover Your Signature Look</h1>
+        <p>OSCARFRESH brings the latest phones and accessories to modern customers.</p>
+        <a class="hero-button" href="products.html">buy now</a>
+      </div>
+    </section>
+
+    <section class="search-panel" aria-labelledby="search-title">
+      <h2 id="search-title">Find what you need</h2>
+      <form id="page-search" class="search-form" onsubmit="return findText();">
+        <label for="search-query">Search page content</label>
+        <input id="search-query" name="search-query" type="search" placeholder="Search this page" aria-label="Search this page" />
+        <button type="submit">Search</button>
+      </form>
+      <p id="search-feedback" class="search-feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="feature-grid" aria-label="Key design features">
+      <article class="feature-card">
+        <img src="Screenshot 2026-05-21 043552.png" alt="Budget smartphones on display" />
+        <h3>Budget Phones</h3>
+        <p>Affordable smartphones from well-known brands, selected for value and reliability.</p>
+      </article>
+      <article class="feature-card">
+        <img src="Screenshot 2026-05-21 043811.png" alt="Latest mobile phones and smartphones" />
+        <h3>Mobile Phones</h3>
+        <p>Latest phones from Apple, Samsung, Tecno, Itel, Infinix and more brands.</p>
+      </article>
+      <article class="feature-card">
+        <img src="Screenshot 2026-05-21 044205.png" alt="Tech accessories and chargers" />
+        <h3>Accessories & Tech</h3>
+        <p>Chargers, earbuds, smartwatches, cables, and phone protection gear.</p>
+      </article>
+    </section>
+
+    <section class="media-section" aria-labelledby="media-title">
+      <div class="media-text">
+        <h2 id="media-title">Product audio review</h2>
+        <p>Listen to a short review of our most popular phones and accessories to help you decide.</p>
+        <audio controls>
+          <source src="WhatsApp Ptt 2026-05-17 at 22.06.50.ogg" type="audio/ogg" />
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+      <div class="social-feed" aria-label="Social media updates">
+        <h3>Social feed</h3>
+        <div class="feed-item">
+          <time datetime="2026-05-10">May 10, 2026</time>
+          <p>Check out our latest deals and promotions!</p>
+        </div>
+        <div class="feed-item">
+          <time datetime="2026-05-08">May 8, 2026</time>
+          <p>Customer satisfaction survey reveals 95% love our mobile checkout process.</p>
+        </div>
+        <div class="feed-item">
+          <time datetime="2026-05-06">May 6, 2026</time>
+          <p>Behind the scenes: how OSCARFRESH selects reliable phones and essential accessories.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-boxes" aria-label="Quick actions">
+      <div class="cta-card">
+        <h3>Explore the Shop</h3>
+        <p>View new collections, seasonal steals, and trending accessories.</p>
+        <a href="products.html">Start buying</a>
+      </div>
+      <div class="cta-card">
+        <h3>Join the Community</h3>
+        <p>Follow us on social media for styling tips, promotions, and new arrivals.</p>
+        <div class="social-buttons">
+          <a href="#" aria-label="Visit our Facebook page">Facebook</a>
+          <a href="#" aria-label="Visit our Instagram page">Instagram</a>
+          <a href="#" aria-label="Visit our Twitter page">Twitter</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>OSCARFRESH | Responsive e-commerce prototype</p>
+    <p>Designed to work on phones, tablets, and desktop browsers.</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('site-navigation');
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+
+    function findText() {
+      const query = document.getElementById('search-query').value.toLowerCase().trim();
+      const feedback = document.getElementById('search-feedback');
+      const pageText = document.body.innerText.toLowerCase();
+      if (!query) {
+        feedback.textContent = 'Enter a word or phrase to search this page.';
+        return false;
+      }
+      const found = pageText.includes(query);
+      feedback.textContent = found ? `Text found: "${query}"` : `No results found for "${query}".`;
+      return false;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSCARFRESH | FAQ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="page-header">
+    <div class="brand">
+      <a href="index.html"><span class="logo">OSCARFRESH - PHONES AND ACCESSORIES</span></a>
+      <p class="tagline">Frequently asked questions</p>
+    </div>
+    <button class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
+    <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html" aria-current="page">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="search-panel" aria-labelledby="search-title">
+      <h1 id="search-title">Common customer questions</h1>
+      <form id="page-search" class="search-form" onsubmit="return findText();">
+        <label for="search-query">Search page content</label>
+        <input id="search-query" name="search-query" type="search" placeholder="Search FAQs" aria-label="Search this page" />
+        <button type="submit">Search</button>
+      </form>
+      <p id="search-feedback" class="search-feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="media-section" aria-labelledby="faq-title">
+      <div class="media-text">
+        <h2 id="faq-title">Ordering and delivery</h2>
+        <p>We accept major payment methods and confirm every order by email. Orders usually ship within two business days.</p>
+        <p>Delivery times vary by region, with customer support available for tracking information.</p>
+      </div>
+      <div class="social-feed" aria-label="FAQ answers">
+        <h3>FAQ</h3>
+        <div class="feed-item">
+          <p><strong>Q:</strong> Is checkout secure?</p>
+          <p><strong>A:</strong> Yes. We use SSL encryption and follow payment security best practices.</p>
+        </div>
+        <div class="feed-item">
+          <p><strong>Q:</strong> Can I use mobile devices?</p>
+          <p><strong>A:</strong> Yes. The site is optimized for phones and tablets as well as desktop browsers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-boxes" aria-label="FAQ details">
+      <div class="cta-card">
+        <h3>Returns</h3>
+        <p>Items can be returned within 30 days if unused and in original condition.</p>
+      </div>
+      <div class="cta-card">
+        <h3>Support</h3>
+        <p>Contact our team through email or the online form for help with orders.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>OSCARFRESH | Answers for phones & accessories customers</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('site-navigation');
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+    function findText() {
+      const query = document.getElementById('search-query').value.toLowerCase().trim();
+      const feedback = document.getElementById('search-feedback');
+      const pageText = document.body.innerText.toLowerCase();
+      if (!query) {
+        feedback.textContent = 'Enter a word or phrase to search this page.';
+        return false;
+      }
+      const found = pageText.includes(query);
+      feedback.textContent = found ? `Text found: "${query}"` : `No results found for "${query}".`;
+      return false;
+    }
+  </script>
+</body>
+</html>

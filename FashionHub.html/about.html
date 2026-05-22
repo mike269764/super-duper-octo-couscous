@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSCARFRESH | About</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="page-header">
+    <div class="brand">
+      <a href="index.html"><span class="logo">OSCARFRESH - PHONES AND ACCESSORIES</span></a>
+      <p class="tagline">About our tech & accessories journey</p>
+    </div>
+    <button class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
+    <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="blog.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="search-panel" aria-labelledby="search-title">
+      <h1 id="search-title">Our mission and values</h1>
+      <form id="page-search" class="search-form" onsubmit="return findText();">
+        <label for="search-query">Search page content</label>
+        <input id="search-query" name="search-query" type="search" placeholder="Search about page" aria-label="Search this page" />
+        <button type="submit">Search</button>
+      </form>
+      <p id="search-feedback" class="search-feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="media-section" aria-labelledby="story-title">
+      <div class="media-text">
+        <h2 id="story-title">Our story</h2>
+        <p>OSCARFRESH was founded to bring quality phones and accessories online. The website model focuses on clear product information, secure checkout, and strong customer service.</p>
+        <p>We aim for accessible browsing, trusted device sourcing, and reliable delivery to give every customer confidence when buying online.</p>
+      </div>
+      <div class="social-feed" aria-label="Team and ethics highlights">
+        <h3>Why customers trust us</h3>
+        <div class="feed-item">
+          <time datetime="2026-05-05">May 5, 2026</time>
+          <p>Our team commits to quality and accessible labelled product information.</p>
+        </div>
+        <div class="feed-item">
+          <time datetime="2026-05-03">May 3, 2026</time>
+          <p>We use accessible text, keyboard support, and responsive layouts for every device.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-boxes" aria-label="Organizational values">
+      <div class="cta-card">
+        <h3>Accessible design</h3>
+        <p>Semantic HTML and strong colour contrast are part of our user-friendly website design.</p>
+        <a href="contact.html">Tell us your feedback</a>
+      </div>
+      <div class="cta-card">
+        <h3>Responsible sourcing</h3>
+        <p>We prioritise reliable suppliers and sustainable packaging across our electronics and accessory ranges.</p>
+        <a href="products.html">Browse responsibly sourced devices</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>OSCARFRESH | Built for phones & accessories shopping</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('site-navigation');
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+    function findText() {
+      const query = document.getElementById('search-query').value.toLowerCase().trim();
+      const feedback = document.getElementById('search-feedback');
+      const pageText = document.body.innerText.toLowerCase();
+      if (!query) {
+        feedback.textContent = 'Enter a word or phrase to search this page.';
+        return false;
+      }
+      const found = pageText.includes(query);
+      feedback.textContent = found ? `Text found: "${query}"` : `No results found for "${query}".`;
+      return false;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSCARFRESH | News</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="page-header">
+    <div class="brand">
+      <a href="index.html"><span class="logo">OSCARFRESH - PHONES AND ACCESSORIES</span></a>
+      <p class="tagline">Latest updates and social news</p>
+    </div>
+    <button class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
+    <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html" aria-current="page">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="search-panel" aria-labelledby="search-title">
+      <h1 id="search-title">Social media updates</h1>
+      <form id="page-search" class="search-form" onsubmit="return findText();">
+        <label for="search-query">Search page content</label>
+        <input id="search-query" name="search-query" type="search" placeholder="Search news updates" aria-label="Search this page" />
+        <button type="submit">Search</button>
+      </form>
+      <p id="search-feedback" class="search-feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="feature-grid" aria-label="News articles">
+      <article class="feature-card">
+        <img src="blog-launch-update.png" alt="Product launch event with crowd" />
+        <h3>Product launch updates</h3>
+        <p>We share live coverage of new phone launches and hands-on accessory reviews from events worldwide.</p>
+      </article>
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=80" alt="White smartphone with social media app open" />
+        <h3>Twitter engagement update</h3>
+        <p>FashionHub uses Twitter to answer questions, promote new collections, and run polls.</p>
+      </article>
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Reader browsing tech reviews on a tablet" />
+        <h3>Newsfeed feature</h3>
+        <p>Latest posts from the FashionHub blog highlight product reviews, tips, and community Q&A.</p>
+      </article>
+    </section>
+
+    <section class="media-section" aria-labelledby="community-title">
+      <div class="media-text">
+        <h2 id="community-title">Connecting with customers</h2>
+        <p>We share new product stories and behind-the-scenes content to build online communities on Instagram and Twitter.</p>
+      </div>
+      <div class="social-feed" aria-label="Social media highlights">
+        <h3>Recent posts</h3>
+        <div class="feed-item">
+          <time datetime="2026-05-12">May 12, 2026</time>
+          <p>Join our live Q&amp;A with designers and learn how to style your summer look.</p>
+        </div>
+        <div class="feed-item">
+          <time datetime="2026-05-07">May 7, 2026</time>
+          <p>Customer spotlight: sustainable outfit ideas shared by our community.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>OSCARFRESH | Phones & Accessories news</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('site-navigation');
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+    function findText() {
+      const query = document.getElementById('search-query').value.toLowerCase().trim();
+      const feedback = document.getElementById('search-feedback');
+      const pageText = document.body.innerText.toLowerCase();
+      if (!query) {
+        feedback.textContent = 'Enter a word or phrase to search this page.';
+        return false;
+      }
+      const found = pageText.includes(query);
+      feedback.textContent = found ? `Text found: "${query}"` : `No results found for "${query}".`;
+      return false;
+    }
+  </script>
+</body>
+</html>

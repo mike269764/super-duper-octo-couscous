@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSCARFRESH | Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="page-header">
+    <div class="brand">
+      <a href="index.html"><span class="logo">OSCARFRESH - PHONES AND ACCESSORIES</span></a>
+      <p class="tagline">Contact customer support</p>
+    </div>
+    <button class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
+    <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">News</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="search-panel" aria-labelledby="search-title">
+      <h1 id="search-title">Get in touch</h1>
+      <form id="page-search" class="search-form" onsubmit="return findText();">
+        <label for="search-query">Search page content</label>
+        <input id="search-query" name="search-query" type="search" placeholder="Search contact information" aria-label="Search this page" />
+        <button type="submit">Search</button>
+      </form>
+      <p id="search-feedback" class="search-feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="media-section" aria-labelledby="contact-title">
+      <div class="media-text">
+        <h2 id="contact-title">Support and enquiries</h2>
+        <p>Need help with an order? Our support team is ready to assist by email and phone.</p>
+        <p>For faster support, use our online chat or send a message through the contact form below.</p>
+      </div>
+      <div class="social-feed" aria-label="Contact details">
+        <h3>Contact details</h3>
+        <div class="feed-item">
+          <p><strong>Email:</strong>oscaragyeman47@gmail.com </p>
+        </div>
+        <div class="feed-item">
+          <p><strong>Phone:</strong>+233 54 112 5990</p>
+        </div>
+        <div class="feed-item">
+          <p><strong>Working hours:</strong> Mon - Fri, 9am - 6pm</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-boxes" aria-label="Contact form">
+      <div class="cta-card">
+        <h3>Send a message</h3>
+        <p>Use the fields below to contact customer support with order or product questions.</p>
+        <form>
+          <label>
+            Name:
+            <input type="text" name="name" aria-label="Name" required />
+          </label>
+          <label>
+            Email:
+            <input type="email" name="email" aria-label="Email" required />
+          </label>
+          <label>
+            Message:
+            <textarea name="message" rows="5" aria-label="Message" required></textarea>
+          </label>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>OSCARFRESH | Customer care for phones & accessories</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('site-navigation');
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+    function findText() {
+      const query = document.getElementById('search-query').value.toLowerCase().trim();
+      const feedback = document.getElementById('search-feedback');
+      const pageText = document.body.innerText.toLowerCase();
+      if (!query) {
+        feedback.textContent = 'Enter a word or phrase to search this page.';
+        return false;
+      }
+      const found = pageText.includes(query);
+      feedback.textContent = found ? `Text found: "${query}"` : `No results found for "${query}".`;
+      return false;
+    }
+  </script>
+</body>
+</html>

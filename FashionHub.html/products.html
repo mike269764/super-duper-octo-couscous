@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSCARFRESH | Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="page-header">
+    <div class="brand">
+      <a href="index.html"><span class="logo">OSCARFRESH - PHONES AND ACCESSORIES</span></a>
+      <p class="tagline">Shop the latest phones & tech</p>
+    </div>
+    <button class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
+    <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" aria-current="page">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="search-panel" aria-labelledby="search-title">
+      <h1 id="search-title">Shop our complete collections</h1>
+      <form id="page-search" class="search-form" onsubmit="return findText();">
+        <label for="search-query">Search page content</label>
+        <input id="search-query" name="search-query" type="search" placeholder="Search products, phones, accessories" aria-label="Search this page" />
+        <button type="submit">Search</button>
+      </form>
+      <p id="search-feedback" class="search-feedback" aria-live="polite"></p>
+    </section>
+
+    <!-- Clothing section removed: replaced by phones & accessories focus -->
+
+    <section class="feature-grid" aria-label="Mobile phones and devices">
+      <h2 style="grid-column: 1 / -1; margin: 1.5rem 0 0.5rem;">Phones & Mobile Devices</h2>
+      <article class="feature-card">
+        <img src="apple-iphone.png" alt="Orange Apple iPhone with modern display" />
+        <h3>Apple iPhones</h3>
+        <p>Latest iPhone models with advanced features and performance.</p>
+      </article>
+      <article class="feature-card">
+        <img src="samsung-galaxy.png" alt="Samsung Galaxy smartphone in vibrant colours" />
+        <h3>Samsung Galaxy</h3>
+        <p>High-performance Android phones with stunning displays.</p>
+      </article>
+      <article class="feature-card">
+        <img src="tecno-mobile.png" alt="Tecno smartphone affordable and reliable" />
+        <h3>Tecno Mobile</h3>
+        <p>Affordable quality phones popular across African markets.</p>
+      </article>
+      <article class="feature-card">
+        <img src="itel-phones.png" alt="Itel phone budget-friendly mobile device" />
+        <h3>Itel Phones</h3>
+        <p>Budget-friendly mobile solutions with reliable performance.</p>
+      </article>
+      <article class="feature-card">
+        <img src="infinix-devices.png" alt="Infinix smartphone with modern design" />
+        <h3>Infinix Devices</h3>
+        <p>Modern smartphones delivering value and style.</p>
+      </article>
+      <article class="feature-card">
+        <img src="huawei-phones.png" alt="Huawei phone with high-tech features" />
+        <h3>Huawei Phones</h3>
+        <p>Innovative technology and competitive smartphone solutions.</p>
+      </article>
+      <article class="feature-card">
+        <img src="oppo-phones.png" alt="Oppo smartphone with advanced camera" />
+        <h3>Oppo Phones</h3>
+        <p>Sleek design with excellent camera capabilities.</p>
+      </article>
+      <article class="feature-card">
+        <img src="xiaomi-phones.png" alt="Xiaomi mobile phone budget performance" />
+        <h3>Xiaomi Phones</h3>
+        <p>Great value with powerful specs at competitive prices.</p>
+      </article>
+      <article class="feature-card">
+        <img src="realme-devices.png" alt="Realme smartphone new generation" />
+        <h3>Realme Devices</h3>
+        <p>Latest flagship features with affordable pricing.</p>
+      </article>
+    </section>
+
+    <section class="feature-grid" aria-label="Accessories and tech gear">
+      <h2 style="grid-column: 1 / -1; margin: 1.5rem 0 0.5rem;">Accessories & Tech Gear</h2>
+      <article class="feature-card">
+        <img src="chargers-cables.png" alt="Universal phone chargers and USB cables" />
+        <h3>Chargers & Cables</h3>
+        <p>Fast chargers, power banks, and durable USB cables for all devices.</p>
+      </article>
+      <article class="feature-card">
+        <img src="earbuds-earphones.png" alt="Premium wireless earbuds and earphones" />
+        <h3>Earbuds & Earphones</h3>
+        <p>Quality audio with noise-cancelling wireless earbuds and headphones.</p>
+      </article>
+      <article class="feature-card">
+        <img src="smart-watches.png" alt="Smartwatch with fitness tracking features" />
+        <h3>Smart Watches</h3>
+        <p>Wearable technology for fitness tracking and daily notifications.</p>
+      </article>
+      <article class="feature-card">
+        <img src="power-banks.png" alt="Portable power bank for charging devices" />
+        <h3>Power Banks</h3>
+        <p>High-capacity portable chargers to keep your phones powered on the go.</p>
+      </article>
+      <article class="feature-card">
+        <img src="phone-cases-protection.png" alt="Phone protective cases and screen protectors" />
+        <h3>Phone Cases & Protection</h3>
+        <p>Durable protective cases and tempered glass screen protectors.</p>
+      </article>
+      <article class="feature-card">
+        <img src="wireless-chargers.png" alt="Wireless charging pads and accessories" />
+        <h3>Wireless Chargers</h3>
+        <p>Convenient wireless charging pads compatible with most devices.</p>
+      </article>
+    </section>
+
+    <section class="media-section" aria-labelledby="payment-title">
+      <div class="media-text">
+        <h2 id="payment-title">Shop with confidence</h2>
+        <p>OSCARFRESH offers a wide selection of mobile phones and accessories sourced from trusted suppliers across Africa and beyond.</p>
+        <p>Order tracking, secure checkout with SSL protection, and fast delivery help you shop with peace of mind.</p>
+      </div>
+      <div class="social-feed" aria-label="Customer service news">
+        <h3>Latest updates</h3>
+        <div class="feed-item">
+          <time datetime="2026-05-12">May 12, 2026</time>
+          <p>New Tecno and Infinix phones added to inventory with competitive pricing.</p>
+        </div>
+        <div class="feed-item">
+          <time datetime="2026-05-11">May 11, 2026</time>
+          <p>Expanded phone inventory with additional models and local warranty options.</p>
+        </div>
+        <div class="feed-item">
+          <time datetime="2026-05-10">May 10, 2026</time>
+          <p>Accessories section now includes smartwatches and wireless chargers.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>OSCARFRESH | Phones & Accessories for African Markets</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('site-navigation');
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+    function findText() {
+      const query = document.getElementById('search-query').value.toLowerCase().trim();
+      const feedback = document.getElementById('search-feedback');
+      const pageText = document.body.innerText.toLowerCase();
+      if (!query) {
+        feedback.textContent = 'Enter a word or phrase to search this page.';
+        return false;
+      }
+      const found = pageText.includes(query);
+      feedback.textContent = found ? `Text found: "${query}"` : `No results found for "${query}".`;
+      return false;
+    }
+  </script>
+</body>
+</html>
